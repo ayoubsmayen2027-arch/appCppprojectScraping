@@ -1,0 +1,7 @@
+.env
+browser_profile/
+env/
+venv/
+__pycache__/
+results.json
+*.png
